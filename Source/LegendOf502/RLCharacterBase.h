@@ -6,6 +6,8 @@
 #include "GameFramework/Character.h"
 #include "RLCharacterBase.generated.h"
 
+class UInputAction;
+
 UCLASS()
 class LEGENDOF502_API ARLCharacterBase : public ACharacter
 {
